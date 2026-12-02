@@ -28,7 +28,7 @@ pam composer require pushinbr/pam-native-realtime
 pam doctor --fix
 ```
 
-New to PAM? Create a project with `pam init my-app --template native` (see the [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)), then come back here. Composer owns the manifest and the lockfile; `pam composer` runs it on PAM's verified PHP runtime.
+New to PAM? Create a project with `pam init my-app --template native` (see the [PAM Native overview](https://pamphp.com/native/overview/)), then come back here. Composer owns the manifest and the lockfile; `pam composer` runs it on PAM's verified PHP runtime.
 
 <a id="quick-example"></a>
 ## <picture><img src=".github/assets/icons/code.svg" width="22" height="22" alt=""></picture> Quick example
@@ -131,9 +131,9 @@ Security vulnerabilities should be reported through the repository security poli
 <a id="docs"></a>
 ## <picture><img src=".github/assets/icons/book.svg" width="22" height="22" alt=""></picture> Docs
 
-- [PAM Native overview](https://push-in.github.io/pam-docs/native/overview/)
-- [Plugin and native capability model](https://push-in.github.io/pam-docs/native/plugins/)
-- [PAM introduction](https://push-in.github.io/pam-docs/introduction/)
+- [PAM Native overview](https://pamphp.com/native/overview/)
+- [Plugin and native capability model](https://pamphp.com/native/plugins/)
+- [PAM introduction](https://pamphp.com/introduction/)
 - [Changelog](CHANGELOG.md)
 - [Report an issue](https://github.com/push-in/pam-native-realtime/issues)
 - [API reference](docs/api-reference.md)
@@ -155,6 +155,6 @@ PAM runs PHP natively on servers, desktops and phones. This repository is one pi
 | --- | --- | --- | --- |
 | the runtime and CLI | native desktop apps in PHP | native Android and iOS apps in PHP | every official package and plugin |
 
-<sub>Docs: [push-in.github.io/pam-docs](https://push-in.github.io/pam-docs/introduction/) · [Issues](https://github.com/push-in/pam-native-realtime/issues)</sub>
+<sub>Docs: [pamphp.com](https://pamphp.com/introduction/) · [Issues](https://github.com/push-in/pam-native-realtime/issues)</sub>
 
 <p align="center"><sub><a href="LICENSE">Apache License 2.0</a> · Made in Brazil by Pushin</sub></p>

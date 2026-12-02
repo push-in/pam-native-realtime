@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-native-realtime",
     "description": "Laravel Echo style Pusher/Reverb channels and persistent native WebSockets for PAM Native.",
+    "homepage": "https://pamphp.com/packages/native-realtime/",
+    "support": {
+        "docs": "https://pamphp.com/packages/native-realtime/"
+    },
     "type": "pam-native-plugin",
     "license": "Apache-2.0",
     "require": {
