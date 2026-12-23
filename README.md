@@ -76,7 +76,7 @@ The socket, the Pusher protocol, channel auth, heartbeats, reconnects and re-sub
 | --- | --- | --- |
 | Android | API 24+ | OkHttp 5.3.0 |
 | iOS | 15.0+ | `URLSessionWebSocketTask`, `NWPathMonitor`; not validated on a device yet (see `ios/Tests/PusherTests.swift`) |
-| PAM Native | 1.0.35 to < 2.0.0 | From `pam-native.plugin.json`; PHP 8.5+ |
+| PAM Native | 1.53.1 to < 2.0.0 | From `pam-native.plugin.json`; PHP 8.5+ |
 
 <a id="requirements"></a>
 ## <picture><img src=".github/assets/icons/shield.svg" width="22" height="22" alt=""></picture> Permissions and requirements
