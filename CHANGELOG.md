@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- README: the PAM Native row of the requirements table says 1.53.1 to < 2.0.0, the range of
+  `pam-native.plugin.json`. It said 1.0.35 to < 2.0.0, so a project on an older core read that the
+  plugin was compatible and Composer and `pam` refused it (push-in/pam-team#147).
+
 ## 0.4.3 - 2026-11-18
 
 - Fixed: liveness measures silence on a clock that counts deep sleep; returning to the foreground probes a socket silent for 30 s and reconnects if nothing answers in 5 s.
