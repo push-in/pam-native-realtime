@@ -299,6 +299,23 @@ $test('raw socket keeps its typed contract', static function () use ($check): vo
     NativeTestHarness::uninstall();
 });
 
+$test('a raw socket that fails to connect or to report its state completes with the failure', static function () use ($check): void {
+    // the failure is the platform's message, not a wire map: decoding it threw
+    // out of the callback, which never ran
+    $fake = NativeTestHarness::install();
+    $fake->fail('realtime', 'connect', 'Connection refused');
+    $fake->fail('realtime', 'state', 'Unknown realtime socket socket-9');
+    $connected = [];
+    $states = [];
+    $socket = new RealtimeSocket();
+    $socket->connect('wss://realtime.example.test/app', [], [], static function (?string $id, ?string $error) use (&$connected): void { $connected[] = [$id, $error]; });
+    $socket->state('socket-9', static function (Pam\Native\Realtime\RealtimeConnectionState $state) use (&$states): void { $states[] = $state; });
+    $check($connected === [[null, 'Connection refused']], 'failed connect: '.json_encode($connected));
+    $check($states === [Pam\Native\Realtime\RealtimeConnectionState::Failed], 'failed state: '.json_encode($states));
+    $fake->assertSatisfied();
+    NativeTestHarness::uninstall();
+});
+
 $test('a lost native client is reopened with its channels and the latest bearer', static function () use ($check, $calls): void {
     $fake = NativeTestHarness::install();
     $deferred = static fn (bool $ok, string $payload = ''): Pam\Native\Testing\StubbedModuleResponse => new Pam\Native\Testing\StubbedModuleResponse(

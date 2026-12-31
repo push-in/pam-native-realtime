@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Fixed
+
+- `RealtimeSocket::connect()` and `RealtimeSocket::state()` complete when the platform call fails.
+  The PHP side decoded the failure message as a wire map, so the callback never ran and the app got
+  a "Wire payload is truncated." error instead. A failed `connect()` now completes with no
+  identifier and the platform's message, and a failed `state()` with `Failed`.
+
 ### Documentation
 
 - README: the PAM Native row of the requirements table says 1.53.1 to < 2.0.0, the range of
